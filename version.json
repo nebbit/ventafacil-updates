@@ -1,6 +1,6 @@
 {
-  "version": "4.0.2",
-  "notas": "Version actual de VentaFacil.",
-  "url": "",
+  "version": "4.0.3",
+  "notas": "(PRUEBA) Novedades de esta version:\n- Encabezado RUC del proveedor en facturas\n- Mejoras en la tabla de facturas no autorizadas",
+  "url": "https://github.com/nebbit/ventafacil-updates",
   "obligatoria": false
 }
