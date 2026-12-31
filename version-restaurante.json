@@ -1,7 +1,6 @@
 {
-  "version": "99.0.0",
-  "notas": "Prueba de actualizacion automatica.",
-  "instalador": "https://github.com/nebbit/ventafacil-updates/releases/download/restaurante-prueba/VentaFacil_Restaurantes_Update.exe",
-  "sha256": "e2fb711cb6f7f564ac6d0b0259ae58a4f5ff86dda6f7f303db9662c921ba50ef",
-  "url": "https://www.nebbit.com"
+  "version": "4.0.2",
+  "notas": "Version actual de VentaFacil Restaurante.",
+  "url": "",
+  "obligatoria": false
 }
